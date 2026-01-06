@@ -1,0 +1,22 @@
+{
+  "mcpServers": {
+    "mission-tools": {
+      "command": "python3",
+      "args": ["mcp_servers/repo_tools.py"],
+      "disabled": false,
+      "autoApprove": []
+    },
+    "aws-readonly": {
+      "command": "python3",
+      "args": ["-m", "awslabs.aws_api_mcp_server.server"],
+      "env": {
+        "AWS_PROFILE": "marinecx",
+        "AWS_REGION": "ap-southeast-1",
+        "READ_OPERATIONS_ONLY": "true",
+        "AWS_API_MCP_ALLOW_UNRESTRICTED_LOCAL_FILE_ACCESS": "no-access"
+      },
+      "disabled": false,
+      "autoApprove": []
+    }
+  }
+}
